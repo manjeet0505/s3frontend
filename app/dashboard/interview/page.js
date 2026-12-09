@@ -13,6 +13,15 @@ import {
 // ─── Interview Type Definitions ───────────────────────────────────────────────
 
 const CATEGORIES = [
+    {
+    id: 'role',
+    label: 'Role-Based',
+    icon: Briefcase,
+    color: 'cyan',
+    types: [
+      { id: 'role_based', label: 'My Target Role', desc: 'Questions tailored to your profile and target role, for any field', icon: '🎯' },
+    ],
+  },
   {
     id: 'algorithms',
     label: 'Algorithms',
@@ -187,8 +196,8 @@ function DifficultyBadge({ difficulty }) {
 // ─── Setup Phase ──────────────────────────────────────────────────────────────
 
 function SetupPhase({ onStart }) {
-  const [activeCategory, setActiveCategory] = useState('algorithms');
-  const [selectedType, setSelectedType] = useState('dsa');
+  const [activeCategory, setActiveCategory] = useState('role');
+  const [selectedType, setSelectedType] = useState('role_based');
   const [experience, setExperience] = useState('junior');
   const [companyTier, setCompanyTier] = useState('any');
   const [questionCount, setQuestionCount] = useState(5);
